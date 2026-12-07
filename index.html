@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ansel Rosato Portfolio</title>
+<meta name="claude:search" content="A mechanical engineering portfolio laid out like a set of engineering drawing sheets. It walks through production tooling redesign, a pressure-washer screen booth, a generator test rig and a walking hexapod robot, with photos, videos, drawings and test results. Similar to a design engineer's project portfolio or drawing package.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  work: a design engineer showing real hardware to a hiring team
+   IDEA   a drawing package: every project is a sheet with its own title block
+   PICTURE large photos and video of the actual hardware, the result figure set beside it
+   COLOUR drawing-paper white, ink black, layout-fluid blue field, redline red for results
+   TYPE   Barlow Condensed (drafting lettering) + Barlow
+   LAYOUT blue band with name and sheet index; each sheet: title block, story beside picture, evidence below */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1216);--ink:light-dark(#14171c,#e8ebf0);--mute:light-dark(#5a626e,#9aa3b0);--line:light-dark(#d5d9df,#2c323b);--panel:light-dark(#f3f5f8,#171b21);--blue:#1638b8;--blue2:light-dark(#e6ebfa,#18224a);--red:light-dark(#d42a1f,#ff6b5e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:600;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(34px,4.4vw,50px)}h3{font-size:24px}
+p{margin:0 0 12px;max-width:68ch}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+.band{padding-block:clamp(32px,4.5vw,68px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:var(--blue);color:#fff;padding-inline:max(5vw,16px)}
+.nav .wrap{display:flex;gap:4px 22px;align-items:center;flex-wrap:wrap;min-height:56px;padding-block:6px}
+.nav b{font:600 20px "Barlow Condensed",sans-serif;margin-right:auto}
+.nav a{flex:none;text-decoration:none;font-weight:500;opacity:.85;white-space:nowrap}.nav a:hover{opacity:1;text-decoration:underline}
+.hero{background:var(--blue);color:#fff;padding-top:clamp(20px,3vw,40px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:stretch}
+.hero h1{font-size:clamp(52px,7vw,92px);font-weight:700}
+.hero .sub{font-size:19px;opacity:.9;margin-top:14px;max-width:46ch}
+.tb{margin-top:28px;border:1.5px solid rgba(255,255,255,.75);border-collapse:collapse;width:100%;font-size:15px}
+.tb td{border:1px solid rgba(255,255,255,.4);padding:9px 12px;vertical-align:top}
+.tb td:first-child{font:600 15px "Barlow Condensed",sans-serif;white-space:nowrap;width:1%}
+.tb a{text-decoration:none;font-weight:600}.tb a:hover{text-decoration:underline}
+.tb .r{color:#fff;font-weight:600;white-space:nowrap;text-align:right}
+.hero figure{margin:0;position:relative;min-height:420px;border-radius:4px;overflow:hidden;background:#cfd3d8}
+.hero figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero figcaption{position:absolute;left:12px;bottom:12px;right:12px;background:rgba(10,14,22,.78);color:#fff;padding:8px 12px;border-radius:3px;font-size:14px}
+.rm{display:none;font-weight:600}
+@media(max-width:600px){.tb .r{display:none}.rm{display:inline}.nav .wrap{flex-wrap:nowrap;overflow-x:auto;gap:18px}.nav b{display:none}}
+.contactline{margin-top:18px;font-size:15px;opacity:.9}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero figure{min-height:340px;order:2}.tb .r{white-space:normal}}
+</style>
+<nav class="nav"><div class="wrap"><b>Ansel H. Rosato</b><a href="#amphenol">Amphenol FSI</a><a href="#torq">EDES 200</a><a href="#spider">SPIDER Lab</a><a href="#redbird">EDES 120</a><a href="#contact">Contact</a></div></nav>
+<header class="hero band">
+<div class="wrap">
+<div>
+<h1>Ansel H. Rosato</h1>
+<p class="sub">Mechanical engineering student at Rice University, minoring in Engineering Design. I design tooling, fixtures and test hardware, then build it and prove it works.</p>
+<table class="tb">
+<tr><td>Sheet 1</td><td><a href="#amphenol">MTXB blade tooling, Amphenol FSI</a><br>Reverse engineering and redesign of production tools</td></tr>
+<tr><td>Sheet 2</td><td><a href="#torq">Generator test rig, EDES 200</a><br>Automated benchtop rig for Rice Wind Energy</td></tr>
+<tr><td>Sheet 3</td><td><a href="#spider">SPIDER Lab hexapod</a><br>Co-founded student robotics team</td></tr>
+<tr><td>Sheet 4</td><td><a href="#redbird">Screen restoration station, EDES 120</a><br>Contained 2,000 PSI wash booth for a print studio</td></tr>
+</table>
+<p class="contactline">ar303@rice.edu · <a href="https://www.linkedin.com/in/ansel-h-rosato">linkedin.com/in/ansel-h-rosato</a></p>
+</div>
+<figure><img src="m/mt_tools.jpg" alt="Original MT blade assembly tool and three pin holder tools on a gray bench"><figcaption>The original MTXB tools I reverse engineered: one MT blade assembly tool and three pin holder tools, with no drawings and no spares.</figcaption></figure>
+</div>
+</header>
+
+<style>
+.sheet{border-top:2px solid var(--ink)}
+.sheet:nth-of-type(even){background:var(--panel)}
+.tblock{display:grid;grid-template-columns:auto minmax(0,1fr) auto;border:1.5px solid var(--ink);margin-bottom:28px;font-size:14.5px}
+.tblock>div{padding:8px 14px;border-right:1px solid var(--line)}.tblock>div:last-child{border-right:0}
+.tblock .no{font:700 28px/1 "Barlow Condensed",sans-serif;display:grid;place-items:center;background:var(--ink);color:var(--bg);min-width:84px}
+.tblock dl{display:flex;flex-wrap:wrap;gap:4px 26px;margin:0}
+.tblock dt{color:var(--mute);font-size:13px}.tblock dd{margin:0;font-weight:600}
+.tblock .rev{display:grid;place-items:center;color:var(--mute);font-size:13px;text-align:center}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,52px);align-items:start}
+.lead{font-size:19px}
+.big{font:700 clamp(54px,7vw,84px)/.95 "Barlow Condensed",sans-serif;color:var(--red);white-space:nowrap}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:14px 22px;margin:18px 0 22px}
+.figs div{border-top:2px solid var(--ink);padding-top:6px}
+.figs b{display:block;font:700 32px/1.1 "Barlow Condensed",sans-serif}
+.figs span{color:var(--mute);font-size:14.5px}
+.steps{list-style:none;padding:0;margin:14px 0;display:grid;gap:12px}
+.steps li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px}
+.steps li::before{content:attr(data-n);font:700 17px/1 "Barlow Condensed",sans-serif;width:30px;height:30px;border:1.5px solid var(--ink);border-radius:50%;display:grid;place-items:center}
+.shot{margin:0;cursor:zoom-in;background:var(--bg);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.shot img,.shot video{width:100%;height:100%;object-fit:cover}
+.shot figcaption{font-size:14px;color:var(--mute);padding:8px 12px;background:var(--bg)}
+.vid{cursor:auto}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}.gallery.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:900px){.gallery,.gallery.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.gallery,.gallery.g4{grid-template-columns:1fr}}
+.gallery .shot{display:flex;flex-direction:column}.gallery .shot img{aspect-ratio:4/3;object-fit:cover}
+.gallery .dw img{object-fit:contain;background:#fff;padding:6px}
+h3{margin:34px 0 12px}
+.note{font-size:14px;color:var(--mute)}
+@media(max-width:820px){.cols{grid-template-columns:1fr}.tblock{grid-template-columns:auto minmax(0,1fr)}.tblock .rev{display:none}}
+</style>
+
+<section class="sheet band" id="amphenol"><div class="wrap">
+<div class="tblock"><div class="no">01</div><div><h2>MTXB blade tooling</h2><dl><div><dt>Where</dt><dd>Amphenol FSI, mechanical design engineering intern</dd></div><div><dt>Role</dt><dd>Sole designer, capstone project</dd></div><div><dt>Tools</dt><dd>SolidWorks, GD&amp;T, comparator, pin gauges</dd></div></dl></div><div class="rev">Released<br>FSTF11212<br>FSTF11215</div></div>
+<p class="lead">My capstone from the internship, slide by slide. Every THDM connector needed one MTXB blade, and every blade was built on a single set of undocumented, 15+ year-old tools. Here's how I rebuilt them.</p>
+<style>
+.walk{display:grid;gap:28px;margin-top:8px}
+.walk article{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(18px,3vw,36px);align-items:center}
+.walk figure{margin:0;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:#fff;cursor:zoom-in}
+.walk figure img{width:100%;aspect-ratio:16/9;object-fit:contain}
+.walk .n{font:700 15px "Barlow Condensed",sans-serif;color:var(--mute)}
+.walk h4{font:600 26px/1.1 "Barlow Condensed",sans-serif;margin:2px 0 8px}
+.walk p{margin:0}
+.walk .hit{color:var(--red);font-weight:600}
+@media(max-width:820px){.walk article{grid-template-columns:1fr}}
+</style>
+<div class="walk" id="walk"></div>
+<h3>Full drawing sets</h3>
+<p>Every sheet of each released drawing package, assembly first, then the detail drawings. Scroll through a set, or click a sheet to open it full screen; click again to zoom in on the GD&amp;T callouts. Most of these tools went into use after my internship ended, so I don't have line data for them, but every part I designed passed inspection.</p>
+<style>
+.dset{border-top:1.5px solid var(--ink);padding-top:14px;margin-top:26px}
+.dhead{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;justify-content:space-between}
+.dhead h4{font:600 26px/1.1 "Barlow Condensed",sans-serif;margin:0}
+.dhead span{color:var(--mute);font-size:15px;white-space:nowrap}
+.dset>p{margin:4px 0 12px}
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:10px}
+.strip figure{flex:0 0 min(86%,600px);scroll-snap-align:start;margin:0;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:#fff;cursor:zoom-in}
+.strip img{width:100%;aspect-ratio:11/8.5;object-fit:contain}
+.strip figcaption{font-size:13.5px;color:#4a525e;padding:6px 10px;border-top:1px solid #e3e6ea;background:#fff}
+.sctl{display:flex;gap:10px;align-items:center}
+.sctl button{min-width:44px;min-height:44px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:4px;font:600 20px Barlow,sans-serif;cursor:pointer}
+.sctl button:hover{background:var(--ink);color:var(--bg)}
+.sctl button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+</style>
+<div id="sets"></div>
+</div></section>
+
+<section class="sheet band" id="torq"><div class="wrap">
+<div class="tblock"><div class="no">02</div><div><h2>Generator test rig</h2><dl><div><dt>Where</dt><dd>EDES 200, client Rice Wind Energy</dd></div><div><dt>Team</dt><dd>TORQ, 4 students (co-lead)</dd></div><div><dt>Tools</dt><dd>SolidWorks, lathe and mill, ESP32</dd></div></dl></div><div class="rev">3,000+ RPM<br>TORQ-002 to 004</div></div>
+<div class="cols">
+<div>
+<p class="lead">Rice Wind Energy characterized its competition generators on an unanchored bench setup that vibrated, or on trips to an off-site wind tunnel. Each test meant stepping a power supply by hand and typing readings into a spreadsheet, so one session took a whole day.</p>
+<p>Our rig puts a Kraken X60 motor and the generator on one base plate and turns a full test into one click:</p>
+<ol class="steps">
+<li data-n="1"><span><b>Structure and drivetrain.</b> A cone housing with swappable adapter plates holds generators of different sizes concentric with the motor. Bearing blocks come in 10, 12 and 15 mm, with custom rods and a spider coupling between motor and shaft.</span></li>
+<li data-n="2"><span><b>Variable load.</b> The rectified three-phase output runs into a PWM-controlled bank of four 12 Ω, 100 W resistors on a finned heatsink with forced-air cooling, inside a 3D-printed housing.</span></li>
+<li data-n="3"><span><b>Automated test and safety.</b> An ESP32 runs RPM sweeps and logs voltage, current, power, RPM and temperature to a web interface that exports the data. A latching shutoff stops the motor and load on over-temperature, current, voltage, power or run time, backed by a fuse.</span></li>
+</ol>
+<p><b>My parts:</b> I co-led the team and drew the base plate, custom rods and hex adapter mandrel (TORQ-002 to 004). I machined the couplers and adapter, checked the coupling ratings against our speed and torque, designed the load bank and its housing, and co-wrote the control and logging software.</p>
+</div>
+<div>
+<figure class="shot vid"><video src="m/rig.mp4" poster="m/rig_poster.jpg" controls muted loop playsinline preload="metadata" style="aspect-ratio:16/9"></video><figcaption>The shaft spinning through the cone housing during a test run.</figcaption></figure>
+<div class="figs">
+<div><b>≤ 10 min</b><span>to mount a generator; goal met by every tester</span></div>
+<div><b>&lt; 35 lb</b><span>total weight; goal met</span></div>
+<div><b>21 x 15 x 12 in.</b><span>footprint; missed the 16 in. cube goal</span></div>
+</div>
+</div>
+</div>
+<h3>Electrical system</h3>
+<figure class="shot zoom" data-c="Electrical system: ESP32 controller, Kraken motor, rectified generator output into the PWM-controlled load bank, sensors and fuses." style="background:#fff"><img src="m/elec-1.jpg" alt="Wiring diagram of the generator test rig" style="object-fit:contain"><figcaption>An ESP32 drives the Kraken X60 over PWM and reads RPM from the IR tachometer. The generator's three phases go through a bridge rectifier into the 48 Ω load bank, switched by a MOSFET, with an INA228 sensor measuring voltage, current and power.</figcaption></figure>
+<div class="gallery g4" id="rggal"></div>
+</div></section>
+
+<section class="sheet band" id="spider"><div class="wrap">
+<div class="tblock"><div class="no">03</div><div><h2>SPIDER Lab hexapod</h2><dl><div><dt>Where</dt><dd>Rice University student team</dd></div><div><dt>Role</dt><dd>Co-founder</dd></div><div><dt>Tools</dt><dd>SolidWorks, 3D printing, ESP32, servos</dd></div></dl></div><div class="rev">18 DOF<br>baseline</div></div>
+<div class="cols">
+<div>
+<p class="lead">SPIDER Lab is building a modular "helper" hexapod: a six-legged robot with a permanent vision system and a standard mount for swappable task modules, such as a projector and screen for tutoring or a gripper for people with limited mobility.</p>
+<p>Instead of starting from an unproven design, we rebuilt an open-source hexapod as our baseline. It has 18 degrees of freedom and an ESP32 controller, and we wired its electronics ourselves. It now walks.</p>
+<p><b>My part:</b> I co-founded the team, modeled the chassis, integrated the servos and led electrical troubleshooting during assembly. I also recruit members and coordinate work between the mechanical, electrical and software groups.</p>
+<h3 style="margin-top:22px">What's next</h3>
+<ol class="steps">
+<li data-n="A"><span>Depth camera and an NVIDIA Jetson-class computer for vision-based walking and obstacle avoidance.</span></li>
+<li data-n="B"><span>A standard mechanical and electrical interface for modules, plus a lithium-ion battery bay with a battery management system.</span></li>
+<li data-n="C"><span>Single-leg test rigs comparing two smart-servo families on torque, speed and heat, to choose actuators for our own robot.</span></li>
+</ol>
+</div>
+<div class="spcols">
+<style>.spcols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}.spcols .shot img,.spcols .shot video{aspect-ratio:9/16;object-fit:cover}</style>
+<figure class="shot vid"><video src="m/spider.mp4" poster="m/spider_poster.jpg" controls muted loop playsinline preload="metadata"></video><figcaption>First walk on the bench.</figcaption></figure>
+<figure class="shot"><img src="m/spider_chassis.jpg" alt="Hexapod chassis with servos and wiring"><figcaption>Chassis and servo wiring during assembly.</figcaption></figure>
+</div>
+</div>
+</div></section>
+
+<section class="sheet band" id="redbird"><div class="wrap">
+<div class="tblock"><div class="no">04</div><div><h2>Screen restoration station</h2><dl><div><dt>Where</dt><dd>EDES 120, client Red Bird Press</dd></div><div><dt>Team</dt><dd>Spray Specialists, 4 students</dd></div><div><dt>Tools</dt><dd>Wood + FRP, aluminum extrusion, 3D printing</dd></div></dl></div><div class="rev">2,000 PSI<br>wash booth</div></div>
+<div class="cols">
+<div>
+<p class="lead">Red Bird Press, a community print studio, cleaned its screens with a 2,000 PSI pressure washer over an open sink. Water and chemicals sprayed onto drywall and outlets, screens shifted under the spray, and staff wore masks against splashback.</p>
+<p>We built an enclosed, top-loading booth sized for both of the studio's screens (20 x 24 in. and 23 x 31 in.):</p>
+<ol class="steps">
+<li data-n="1"><span><b>Sliding-rail securement.</b> A fixed rail and a sliding rail locked by a custom clutch-clamp hold either screen size against the full spray. The first clamp, a 1.5 in. toggle, couldn't travel the 3 in. needed, so we designed and printed our own.</span></li>
+<li data-n="2"><span><b>Manual gantry.</b> Two nozzles on a T-split ride a gantry moved by external handles. Testing set them 5.5 in. from the screen for a 10 in. spray width.</span></li>
+<li data-n="3"><span><b>Containment and light.</b> A sealed, FRP-lined booth with a sloped drainage ramp, and LED strips behind frosted acrylic so operators can see leftover emulsion.</span></li>
+</ol>
+<p>The concept came out of 116 ideas, 35 combined designs and a weighted decision matrix that put durability first. Our chosen design scored 3.9 of 5, ahead of 9 finalists.</p>
+</div>
+<div>
+<figure class="shot"><img src="m/rb_final.jpg" alt="Finished booth lit from behind, annotated with lights, rails and drain"><figcaption>The finished booth, backlit, with its main parts labelled.</figcaption></figure>
+</div>
+</div>
+<h3>Test results</h3>
+<style>
+.res{width:100%;border-collapse:collapse;font-size:15.5px}
+.res th,.res td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+.res th{font:600 15px "Barlow Condensed",sans-serif;color:var(--mute);border-bottom:1.5px solid var(--ink)}
+.res td:first-child{font-weight:600}
+.ok{color:var(--blue);font-weight:600;white-space:nowrap}:root[data-theme=dark] .ok{color:#8aa4ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .ok{color:#8aa4ff}}
+.miss{color:var(--red);font-weight:600;white-space:nowrap}
+</style>
+<div class="scroll"><table class="res stack"><thead><tr><th>Requirement</th><th>Target</th><th>Result</th><th></th></tr></thead><tbody>
+<tr><td>Screen movement under spray</td><td>Under 5 mm</td><td>1/8 in. (about 3 mm) at full pressure</td><td class="ok">Met</td></tr>
+<tr><td>Operating force</td><td>Under 15 lb</td><td>No step over 12 lb on average</td><td class="ok">Met</td></tr>
+<tr><td>Noise</td><td>Under 90 dB (OSHA)</td><td>Never exceeded 90 dB</td><td class="ok">Met</td></tr>
+<tr><td>Durability</td><td>3-hour shake test</td><td>Still working at the end; legs slightly unstable</td><td class="ok">Met</td></tr>
+<tr><td>Screen sizes</td><td>Both studio sizes</td><td>Both fit</td><td class="ok">Met</td></tr>
+<tr><td>Visibility</td><td>Emulsion easy to see</td><td>Easy to see through the backlight</td><td class="ok">Met</td></tr>
+</tbody></table></div>
+<div class="gallery" id="rbgal"></div>
+</div></section>
+
+
+
+<style>
+.foot{background:var(--ink);color:var(--bg)}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:baseline;justify-content:space-between}
+.foot h2{font-size:clamp(32px,4vw,44px)}
+.foot p{margin:0;font-size:17px}
+</style>
+<footer class="foot band" id="contact"><div class="wrap">
+<h2>Thanks for looking</h2>
+<p>ar303@rice.edu · <a href="https://www.linkedin.com/in/ansel-h-rosato">linkedin.com/in/ansel-h-rosato</a></p>
+</div></footer>
+
+<style>
+dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh}
+dialog::backdrop{background:rgba(8,10,14,.86)}
+dialog[open]{display:flex;flex-direction:column;align-items:center}
+.lbv{max-width:96vw;max-height:86vh;overflow:auto;border-radius:3px;background:#fff}
+.lbv img{max-width:96vw;max-height:86vh;object-fit:contain;cursor:zoom-in;display:block}
+.lbv.z img{max-width:none;max-height:none;width:auto;cursor:zoom-out}
+dialog p{color:#fff;margin:8px 2px 0;font-size:15px;max-width:none;text-align:center}
+.lbb{position:fixed;min-width:48px;min-height:48px;border:0;border-radius:50%;background:#fff;color:#111;font-size:24px;cursor:pointer}
+#lbx{top:12px;right:12px}#lbp{left:12px;top:50%}#lbn{right:12px;top:50%}
+.lbb[hidden]{display:none}
+</style>
+<dialog id="lb"><button class="lbb" id="lbx" aria-label="Close">×</button><button class="lbb" id="lbp" aria-label="Previous sheet">‹</button><button class="lbb" id="lbn" aria-label="Next sheet">›</button><div class="lbv" id="lbv"><img id="lbi" alt=""></div><p id="lbc"></p></dialog>
+
+<script>
+{
+const walk=[
+['The project','These two tools assembled every MTXB blade for the THDM connector line. Redesigning them was my capstone at the end of the summer.'],
+['Why it mattered','Each THDM connector uses one MTXB blade, and demand for the line is growing. If these tools went down, so did production.'],
+['The mystery','The tools came over in an acquisition more than 15 years ago, with no drawings and no spares. Operators were patching worn parts with 3D-printed fixes, and one tool broke twice in a single week.'],
+['The hard one','The pin holder tool made no sense at first: its outer pins seemed to touch nothing, and it jammed if you fully tightened the top plate. Figuring out why became the core of the project.'],
+['Investigation','I took every part apart and measured it with calipers, the optical comparator and pin gauges, and tested the spring to see how far it travels in use. The surprise: three "identical" pin holder tools had different internal features.'],
+['Design changes','The old pins were permanently press-fit and brittle, so they chipped. I switched to 17-4 PH stainless with a light interference fit and Loctite, so a damaged pin can be heated out and replaced, and added an internal cut so debris can be cleared.'],
+['Checking the numbers','Worst-case tolerance stack-ups set the allowed range for every critical feature. This is where I found <span class="hit">the pin-pressing extrusion could be 0.040 in. too wide</span>, enough to overload and snap the pins.'],
+['Final design','Corrected geometry, replaceable wear parts and full GD&amp;T drawings. I also worked with our purchasing department to source the machine shop.'],
+['What I learned','The red drawing is my first attempt; the green one is a month later. Machining methods, relief radii, press fits and hardware standards all show up in the difference.'],
+['Results','We ordered two full sets for about $10K, giving the line its first backup. On the first production batch, <span class="hit">2 of 400 pins snapped, down from about 40 of every 1,000</span>.']];
+document.getElementById('walk').innerHTML=walk.map((w,i)=>`<article><figure class="zoom" data-c="Slide ${i+1}: ${w[0]}"><img src="m/cap-${String(i+1).padStart(2,'0')}.jpg" alt="Capstone slide ${i+1}: ${w[0]}"></figure><div><div class="n">Slide ${i+1} of 10</div><h4>${w[0]}</h4><p>${w[1]}</p></div></article>`).join('');
+const sets=[
+['mtxb','MT blade assembly tool (FSTF11212)','Capstone tool. Assembly with parts list, then base, plates, receptacle plate and lever.',7,'Assembly'],
+['pinholder','Pin holder blade tool (FSTF11213 to 11215)','Capstone tool with the tolerance problem. Assembly, then the tool bodies, top plate, lever and the 17-4 PH pins.',11,'Assembly'],
+['curing','D-MT adhesive curing fixture (FSTF11227 to 11229)','Designed by me. Holds nano D-MT parts while O-rings cure in fluorosilicone epoxy. Assembly, exploded view, subassemblies and plates.',8,'Assembly'],
+['seal','D-MT seal stamp (FSTF11235, 11236)','Designed by me. Presses the O-rings into place with the epoxy. Assembly, stamp body and contact faces.',5,'Assembly'],
+['arbor','Arbor press top tool holder (FSTF10413)','A replacement for a holder that broke. I measured the press and designed the new part.',2,'Sheet 1'],
+['install','Installation base (FSTF11226)','Holds parts while internal components are installed.',1,'Sheet 1']];
+const pg=(s,i)=>`m/sets/${s}-${String(i).padStart(2,'0')}.jpg`;
+document.getElementById('sets').innerHTML=sets.map(([k,n,d,c])=>`<div class="dset"><div class="dhead"><h4>${n}</h4><span>${c} sheet${c>1?'s':''}</span></div><p>${d}</p><div class="strip" id="s-${k}" tabindex="0" aria-label="${n} sheets">${Array.from({length:c},(_,i)=>`<figure class="zoom" data-set="${k}" data-i="${i}" data-c="${n}, sheet ${i+1} of ${c}"><img src="${pg(k,i+1)}" alt="${n}, sheet ${i+1}"><figcaption>Sheet ${i+1} of ${c}${i===0&&c>1?', assembly':''}</figcaption></figure>`).join('')}</div>${c>1?`<div class="sctl"><button data-s="${k}" data-d="-1" aria-label="Previous sheet">‹</button><button data-s="${k}" data-d="1" aria-label="Next sheet">›</button></div>`:''}</div>`).join('');
+const setMap=Object.fromEntries(sets.map(([k,n,d,c])=>[k,Array.from({length:c},(_,i)=>({src:pg(k,i+1),c:`${n}, sheet ${i+1} of ${c}`}))]));
+const near=st=>{const f=Array.from(st.children);let k=0,d=1e9;f.forEach((x,i)=>{const dd=Math.abs(x.offsetLeft-st.offsetLeft-st.scrollLeft);if(dd<d){d=dd;k=i}});return k};
+const stepStrip=(st,dir)=>{const f=Array.from(st.children);const i=Math.max(0,Math.min(f.length-1,near(st)+dir));st.scrollTo({left:f[i].offsetLeft-st.offsetLeft,behavior:'smooth'})};
+document.querySelectorAll('.sctl button').forEach(b=>b.addEventListener('click',()=>stepStrip(document.getElementById('s-'+b.dataset.s),+b.dataset.d)));
+document.querySelectorAll('.strip').forEach(st=>st.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();stepStrip(st,1)}if(e.key==='ArrowLeft'){e.preventDefault();stepStrip(st,-1)}}));
+const rb=[['rb_before','Before','The old setup: an open sink, a pressure washer and no way to hold the screen.'],
+['rb_sketch','Concept sketch','Rails, clamp, backlight and sloped drainage ramp.'],
+['rb_clamp','Clamp prototype','A toggle clamp test that showed we needed a custom 3 in. clutch-clamp.'],
+['rb_gantry','Gantry layout','Spray system, side walls and rails on the back panel.'],
+['rb_spray','Spray test','Dual nozzles on the T-split, tested for spread and distance.']];
+const rg=[['rig_iso','Full assembly','Generator mounted on the rig with its turbine blades.'],
+['rig_sketch','Exploded side view','Motor, cone mount, custom rod, adapters and swappable bearing block.'],
+['rig_parts','Printed housing parts','Cone, adapter plates and bearing blocks before assembly.'],
+['rig_base','Base plate','The aluminum base plate (TORQ-002) with the cone mounted.'],
+['rig_drivetrain','Drivetrain','Motor, machined couplers, spider coupling and custom rod.'],
+['torq002-1','TORQ-002 base plate','Drawn by me.'],
+['torq003-1','TORQ-003 custom rods','Drawn by me. Three rod sizes from one drawing.'],
+['torq004-1','TORQ-004 hex adapter mandrel','Drawn by me and revised with the machine shop to turn the hex adapters.']];
+const card=(a,dw)=>`<figure class="shot zoom${dw?' dw':''}" data-c="${a[1]}: ${a[2]}"><img src="m/${a[0]}.jpg" alt="${a[1]}"><figcaption><b>${a[1]}.</b> ${a[2]}</figcaption></figure>`;
+document.getElementById('rbgal').innerHTML=`<figure class="shot vid"><video src="m/booth.mp4" poster="m/booth_poster.jpg" muted loop autoplay playsinline style="aspect-ratio:4/3;object-fit:cover"></video><figcaption><b>Backlight on.</b> A screen inside the finished booth.</figcaption></figure>`+rb.map(a=>card(a)).join('');
+document.getElementById('rggal').innerHTML=rg.map(a=>card(a,/torq|sketch/.test(a[0]))).join('');
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbc=document.getElementById('lbc');
+const lbv=document.getElementById('lbv'),lbp=document.getElementById('lbp'),lbn=document.getElementById('lbn');let cur=null,ci=0;
+const show=()=>{const it=cur[ci];lbi.src=it.src;lbi.alt=it.c;lbc.textContent=it.c;lbv.classList.remove('z');const m=cur.length>1;lbp.hidden=!m;lbn.hidden=!m};
+document.addEventListener('click',e=>{const f=e.target.closest('.zoom');if(!f)return;if(f.dataset.set){cur=setMap[f.dataset.set];ci=+f.dataset.i}else{const im=f.querySelector('img');cur=[{src:im.src,c:f.dataset.c||''}];ci=0}show();try{lb.showModal()}catch(_){}});
+lbi.addEventListener('click',()=>lbv.classList.toggle('z'));
+lbp.addEventListener('click',()=>{ci=(ci-1+cur.length)%cur.length;show()});
+lbn.addEventListener('click',()=>{ci=(ci+1)%cur.length;show()});
+lb.addEventListener('keydown',e=>{if(!cur||cur.length<2)return;if(e.key==='ArrowRight'){ci=(ci+1)%cur.length;show()}if(e.key==='ArrowLeft'){ci=(ci-1+cur.length)%cur.length;show()}});
+document.getElementById('lbx').addEventListener('click',()=>lb.close());
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+
+}
+</script>
+</body>
+</html>
