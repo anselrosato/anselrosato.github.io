@@ -68,7 +68,7 @@ a{color:inherit}
 </table>
 <p class="contactline">ar303@rice.edu · <a href="https://www.linkedin.com/in/ansel-h-rosato">linkedin.com/in/ansel-h-rosato</a></p>
 </div>
-<figure><img src="m/mt_tools.jpg" alt="Original MT blade assembly tool and three pin holder tools on a gray bench"><figcaption>The original MTXB tools I reverse engineered: one MT blade assembly tool and three pin holder tools, with no drawings and no spares.</figcaption></figure>
+<figure><img src="mt_tools.jpg" alt="Original MT blade assembly tool and three pin holder tools on a gray bench"><figcaption>The original MTXB tools I reverse engineered: one MT blade assembly tool and three pin holder tools, with no drawings and no spares.</figcaption></figure>
 </div>
 </header>
 
@@ -154,7 +154,7 @@ h3{margin:34px 0 12px}
 <p><b>My parts:</b> I co-led the team and drew the base plate, custom rods and hex adapter mandrel (TORQ-002 to 004). I machined the couplers and adapter, checked the coupling ratings against our speed and torque, designed the load bank and its housing, and co-wrote the control and logging software.</p>
 </div>
 <div>
-<figure class="shot vid"><video src="m/rig.mp4" poster="m/rig_poster.jpg" controls muted loop playsinline preload="metadata" style="aspect-ratio:16/9"></video><figcaption>The shaft spinning through the cone housing during a test run.</figcaption></figure>
+<figure class="shot vid"><video src="rig.mp4" poster="rig_poster.jpg" controls muted loop playsinline preload="metadata" style="aspect-ratio:16/9"></video><figcaption>The shaft spinning through the cone housing during a test run.</figcaption></figure>
 <div class="figs">
 <div><b>≤ 10 min</b><span>to mount a generator; goal met by every tester</span></div>
 <div><b>&lt; 35 lb</b><span>total weight; goal met</span></div>
@@ -163,7 +163,7 @@ h3{margin:34px 0 12px}
 </div>
 </div>
 <h3>Electrical system</h3>
-<figure class="shot zoom" data-c="Electrical system: ESP32 controller, Kraken motor, rectified generator output into the PWM-controlled load bank, sensors and fuses." style="background:#fff"><img src="m/elec-1.jpg" alt="Wiring diagram of the generator test rig" style="object-fit:contain"><figcaption>An ESP32 drives the Kraken X60 over PWM and reads RPM from the IR tachometer. The generator's three phases go through a bridge rectifier into the 48 Ω load bank, switched by a MOSFET, with an INA228 sensor measuring voltage, current and power.</figcaption></figure>
+<figure class="shot zoom" data-c="Electrical system: ESP32 controller, Kraken motor, rectified generator output into the PWM-controlled load bank, sensors and fuses." style="background:#fff"><img src="elec-1.jpg" alt="Wiring diagram of the generator test rig" style="object-fit:contain"><figcaption>An ESP32 drives the Kraken X60 over PWM and reads RPM from the IR tachometer. The generator's three phases go through a bridge rectifier into the 48 Ω load bank, switched by a MOSFET, with an INA228 sensor measuring voltage, current and power.</figcaption></figure>
 <div class="gallery g4" id="rggal"></div>
 </div></section>
 
@@ -183,8 +183,8 @@ h3{margin:34px 0 12px}
 </div>
 <div class="spcols">
 <style>.spcols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}.spcols .shot img,.spcols .shot video{aspect-ratio:9/16;object-fit:cover}</style>
-<figure class="shot vid"><video src="m/spider.mp4" poster="m/spider_poster.jpg" controls muted loop playsinline preload="metadata"></video><figcaption>First walk on the bench.</figcaption></figure>
-<figure class="shot"><img src="m/spider_chassis.jpg" alt="Hexapod chassis with servos and wiring"><figcaption>Chassis and servo wiring during assembly.</figcaption></figure>
+<figure class="shot vid"><video src="spider.mp4" poster="spider_poster.jpg" controls muted loop playsinline preload="metadata"></video><figcaption>First walk on the bench.</figcaption></figure>
+<figure class="shot"><img src="spider_chassis.jpg" alt="Hexapod chassis with servos and wiring"><figcaption>Chassis and servo wiring during assembly.</figcaption></figure>
 </div>
 </div>
 </div></section>
@@ -203,7 +203,7 @@ h3{margin:34px 0 12px}
 <p>The concept came out of 116 ideas, 35 combined designs and a weighted decision matrix that put durability first. Our chosen design scored 3.9 of 5, ahead of 9 finalists.</p>
 </div>
 <div>
-<figure class="shot"><img src="m/rb_final.jpg" alt="Finished booth lit from behind, annotated with lights, rails and drain"><figcaption>The finished booth, backlit, with its main parts labelled.</figcaption></figure>
+<figure class="shot"><img src="rb_final.jpg" alt="Finished booth lit from behind, annotated with lights, rails and drain"><figcaption>The finished booth, backlit, with its main parts labelled.</figcaption></figure>
 </div>
 </div>
 <h3>Test results</h3>
@@ -267,7 +267,7 @@ const walk=[
 ['Final design','Corrected geometry, replaceable wear parts and full GD&amp;T drawings. I also worked with our purchasing department to source the machine shop.'],
 ['What I learned','The red drawing is my first attempt; the green one is a month later. Machining methods, relief radii, press fits and hardware standards all show up in the difference.'],
 ['Results','We ordered two full sets for about $10K, giving the line its first backup. On the first production batch, <span class="hit">2 of 400 pins snapped, down from about 40 of every 1,000</span>.']];
-document.getElementById('walk').innerHTML=walk.map((w,i)=>`<article><figure class="zoom" data-c="Slide ${i+1}: ${w[0]}"><img src="m/cap-${String(i+1).padStart(2,'0')}.jpg" alt="Capstone slide ${i+1}: ${w[0]}"></figure><div><div class="n">Slide ${i+1} of 10</div><h4>${w[0]}</h4><p>${w[1]}</p></div></article>`).join('');
+document.getElementById('walk').innerHTML=walk.map((w,i)=>`<article><figure class="zoom" data-c="Slide ${i+1}: ${w[0]}"><img src="cap-${String(i+1).padStart(2,'0')}.jpg" alt="Capstone slide ${i+1}: ${w[0]}"></figure><div><div class="n">Slide ${i+1} of 10</div><h4>${w[0]}</h4><p>${w[1]}</p></div></article>`).join('');
 const sets=[
 ['mtxb','MT blade assembly tool (FSTF11212)','Capstone tool. Assembly with parts list, then base, plates, receptacle plate and lever.',7,'Assembly'],
 ['pinholder','Pin holder blade tool (FSTF11213 to 11215)','Capstone tool with the tolerance problem. Assembly, then the tool bodies, top plate, lever and the 17-4 PH pins.',11,'Assembly'],
@@ -275,7 +275,7 @@ const sets=[
 ['seal','D-MT seal stamp (FSTF11235, 11236)','Designed by me. Presses the O-rings into place with the epoxy. Assembly, stamp body and contact faces.',5,'Assembly'],
 ['arbor','Arbor press top tool holder (FSTF10413)','A replacement for a holder that broke. I measured the press and designed the new part.',2,'Sheet 1'],
 ['install','Installation base (FSTF11226)','Holds parts while internal components are installed.',1,'Sheet 1']];
-const pg=(s,i)=>`m/sets/${s}-${String(i).padStart(2,'0')}.jpg`;
+const pg=(s,i)=>`${s}-${String(i).padStart(2,'0')}.jpg`;
 document.getElementById('sets').innerHTML=sets.map(([k,n,d,c])=>`<div class="dset"><div class="dhead"><h4>${n}</h4><span>${c} sheet${c>1?'s':''}</span></div><p>${d}</p><div class="strip" id="s-${k}" tabindex="0" aria-label="${n} sheets">${Array.from({length:c},(_,i)=>`<figure class="zoom" data-set="${k}" data-i="${i}" data-c="${n}, sheet ${i+1} of ${c}"><img src="${pg(k,i+1)}" alt="${n}, sheet ${i+1}"><figcaption>Sheet ${i+1} of ${c}${i===0&&c>1?', assembly':''}</figcaption></figure>`).join('')}</div>${c>1?`<div class="sctl"><button data-s="${k}" data-d="-1" aria-label="Previous sheet">‹</button><button data-s="${k}" data-d="1" aria-label="Next sheet">›</button></div>`:''}</div>`).join('');
 const setMap=Object.fromEntries(sets.map(([k,n,d,c])=>[k,Array.from({length:c},(_,i)=>({src:pg(k,i+1),c:`${n}, sheet ${i+1} of ${c}`}))]));
 const near=st=>{const f=Array.from(st.children);let k=0,d=1e9;f.forEach((x,i)=>{const dd=Math.abs(x.offsetLeft-st.offsetLeft-st.scrollLeft);if(dd<d){d=dd;k=i}});return k};
@@ -295,8 +295,8 @@ const rg=[['rig_iso','Full assembly','Generator mounted on the rig with its turb
 ['torq002-1','TORQ-002 base plate','Drawn by me.'],
 ['torq003-1','TORQ-003 custom rods','Drawn by me. Three rod sizes from one drawing.'],
 ['torq004-1','TORQ-004 hex adapter mandrel','Drawn by me and revised with the machine shop to turn the hex adapters.']];
-const card=(a,dw)=>`<figure class="shot zoom${dw?' dw':''}" data-c="${a[1]}: ${a[2]}"><img src="m/${a[0]}.jpg" alt="${a[1]}"><figcaption><b>${a[1]}.</b> ${a[2]}</figcaption></figure>`;
-document.getElementById('rbgal').innerHTML=`<figure class="shot vid"><video src="m/booth.mp4" poster="m/booth_poster.jpg" muted loop autoplay playsinline style="aspect-ratio:4/3;object-fit:cover"></video><figcaption><b>Backlight on.</b> A screen inside the finished booth.</figcaption></figure>`+rb.map(a=>card(a)).join('');
+const card=(a,dw)=>`<figure class="shot zoom${dw?' dw':''}" data-c="${a[1]}: ${a[2]}"><img src="${a[0]}.jpg" alt="${a[1]}"><figcaption><b>${a[1]}.</b> ${a[2]}</figcaption></figure>`;
+document.getElementById('rbgal').innerHTML=`<figure class="shot vid"><video src="booth.mp4" poster="booth_poster.jpg" muted loop autoplay playsinline style="aspect-ratio:4/3;object-fit:cover"></video><figcaption><b>Backlight on.</b> A screen inside the finished booth.</figcaption></figure>`+rb.map(a=>card(a)).join('');
 document.getElementById('rggal').innerHTML=rg.map(a=>card(a,/torq|sketch/.test(a[0]))).join('');
 const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbc=document.getElementById('lbc');
 const lbv=document.getElementById('lbv'),lbp=document.getElementById('lbp'),lbn=document.getElementById('lbn');let cur=null,ci=0;
